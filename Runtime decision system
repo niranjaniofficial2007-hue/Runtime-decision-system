@@ -1,0 +1,9 @@
+Runtime decision systemimport java.util.Scanner;
+
+class RuntimeDecision {
+    // Decide action based on input
+    void decide(int choice) {
+        switch (choice) {
+            case 1:
+                System.out.println("Performing Backup Operation...");
+                break;
